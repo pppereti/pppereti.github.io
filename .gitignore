@@ -1,6 +1,3 @@
-# Arquivos de sistema
 *.swp
 .DS_Store
-
-# Caso algum dia use ferramentas Node
-node_modules/
+pass.txt
